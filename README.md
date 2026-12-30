@@ -30,7 +30,7 @@ A curated list of AI subscription and API price comparison resources for ChatGPT
 - [水獭](https://shuita.xyz/)：129 家店铺、4,100 多件商品的 AI 会员订阅现货到手价。
 - [RadarAI](https://radarai.cc/)：AI 低价卡网订阅比价。
 - [PickAI](https://pickai.cc/)：低价卡网订阅比价。
-  [lowb.cc行情] https://lowb.cc/
+-  [lowb.cc行情] https://lowb.cc/
 ## AI 官方订阅地区价
 
 - [AI价网 官方订阅价格](https://aiprice.club/official-price)：ChatGPT、Claude、Gemini、Grok 在两百多个国家和地区的官网和 App Store 价格，按当日汇率折算人民币。
